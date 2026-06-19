@@ -1,0 +1,139 @@
+.home-container {
+    height: 100vh;
+
+    background-image:
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b");
+
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+    rgba(0,0,0,.55);
+}
+
+.content {
+
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    height: 100%;
+
+    padding: 0 80px;
+
+    max-width: 1400px;
+
+    margin: auto;
+}
+
+.left-section {
+    width: 50%;
+    color: white;
+}
+
+.left-section h1 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.left-section h2 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #7fd3ff;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-bottom: 25px;
+    color: #e8e8e8;
+    line-height: 1.8;
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-list li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.stats {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.stat-box {
+
+    background:
+    rgba(255,255,255,.1);
+
+    padding: 15px 20px;
+
+    border-radius: 15px;
+
+    backdrop-filter: blur(10px);
+
+    text-align: center;
+
+    min-width: 120px;
+}
+
+.stat-box h3 {
+    color: #4db8ff;
+    margin: 0;
+}
+
+.stat-box p {
+    color: white;
+    margin: 0;
+}
+
+.right-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plane {
+    position: absolute;
+
+    top: 120px;
+    left: -100px;
+
+    font-size: 40px;
+
+    z-index: 2;
+
+    animation: fly 12s linear infinite;
+}
+
+@keyframes fly {
+
+    0% {
+        left: -100px;
+    }
+
+    100% {
+        left: 110%;
+    }
+}

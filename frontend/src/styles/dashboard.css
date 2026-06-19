@@ -1,0 +1,453 @@
+/* Dashboard Layout */
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f8fc;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 260px;
+  background: #102542;
+  color: white;
+  padding: 30px;
+  position: fixed;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar li:hover {
+  background: #1d3557;
+}
+
+/* Main Content */
+
+.main-content {
+  flex: 1;
+  margin-left: 260px;
+  padding: 30px;
+}
+
+/* Welcome Banner */
+
+.welcome-banner {
+  background: linear-gradient(
+    135deg,
+    #2196f3,
+    #00bcd4
+  );
+
+  color: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  margin-bottom: 25px;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,.1);
+}
+
+.welcome-banner h2 {
+  margin-bottom: 10px;
+}
+
+.welcome-banner p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Planner Card */
+
+.planner-card {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+  margin-bottom: 30px;
+}
+
+.planner-card h3 {
+  margin-bottom: 25px;
+}
+
+.planner-card label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.planner-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+
+  border: 1px solid #ddd;
+  border-radius: 10px;
+
+  outline: none;
+}
+
+.planner-card input:focus {
+  border-color: #2196f3;
+}
+
+/* Interest Grid */
+
+.interest-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(140px, 1fr));
+
+  gap: 15px;
+
+  margin-top: 15px;
+}
+
+.interest-card {
+  background: #ffffff;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  border: 1px solid #eee;
+
+  transition: 0.3s;
+}
+
+.interest-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,.1);
+}
+
+.interest-card.active {
+  background: #2196f3;
+  color: white;
+}
+
+/* Generate Button */
+
+.generate-btn {
+  margin-top: 25px;
+
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  background: linear-gradient(
+    135deg,
+    #2196f3,
+    #00bcd4
+  );
+
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Recommendation Cards */
+
+.recommendations {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 20px;
+
+  margin-bottom: 40px;
+}
+
+.info-card {
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+
+  transition: 0.3s;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+}
+
+.info-card h4 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  margin: 0;
+  color: #666;
+}
+
+/* Weather Card */
+
+.weather-card {
+  background: linear-gradient(
+    135deg,
+    #4facfe,
+    #00f2fe
+  );
+
+  color: white;
+}
+
+/* Hotel Card */
+
+.hotel-card {
+  background: linear-gradient(
+    135deg,
+    #43e97b,
+    #38f9d7
+  );
+
+  color: white;
+}
+
+/* Activity Card */
+
+.activity-card {
+  background: linear-gradient(
+    135deg,
+    #fa709a,
+    #fee140
+  );
+
+  color: white;
+}
+
+/* Budget Card */
+
+.budget-card {
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+
+  color: white;
+}
+
+/* Saved Trips Section */
+
+.saved-section {
+  margin-top: 30px;
+}
+
+.saved-section h3 {
+  margin-bottom: 20px;
+}
+
+/* Table */
+
+.trip-table {
+  width: 100%;
+
+  background: white;
+
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+
+  border-collapse: collapse;
+}
+
+.trip-table th {
+  background: #102542;
+
+  color: white;
+
+  padding: 15px;
+}
+
+.trip-table td {
+  padding: 15px;
+
+  border-bottom:
+    1px solid #eee;
+}
+
+.trip-table tr:hover {
+  background: #f8fbff;
+}
+
+/* Action Buttons */
+
+.action-btn {
+  border: none;
+
+  padding: 8px 14px;
+
+  margin-right: 8px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  color: white;
+}
+
+.view-btn {
+  background: #2196f3;
+}
+
+.share-btn {
+  background: #28a745;
+}
+
+.delete-btn {
+  background: #dc3545;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .recommendations {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .planner-card {
+    padding: 20px;
+  }
+
+  .welcome-banner {
+    padding: 20px;
+  }
+
+  .interest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* Navbar menu items */
+.menu-item {
+  display: block;
+  padding: 13px 15px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  transition: 0.2s;
+  font-size: 0.95rem;
+}
+
+.menu-item:hover {
+  background: #1d3557;
+  color: white;
+}
+
+.active-menu {
+  background: #2196f3;
+  color: white !important;
+}
+
+/* Logo section */
+.logo-section {
+  margin-bottom: 35px;
+}
+
+.logo-section h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+}
+
+/* Menu section */
+.menu-section {
+  flex: 1;
+}
+
+/* Logout button */
+.logout-section {
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+  background: rgba(220, 53, 69, 0.8);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: #dc3545;
+}
+
+/* Sidebar flex layout */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+}
